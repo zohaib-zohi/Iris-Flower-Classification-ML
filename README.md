@@ -53,5 +53,6 @@ Achieved high accuracy on Iris dataset.
 ## Author
 
 Muhammad Zohaib
-
+zohizohaib4@gmail.com
+www.linkedin.com/in/muhammad-zohaib-ai-engineer
 Machine Learning Intern
